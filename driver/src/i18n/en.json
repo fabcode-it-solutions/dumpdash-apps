@@ -1,0 +1,484 @@
+{
+  "app": {
+    "welcome": "Welcome"
+  },
+  "login": {
+    "title": "Login",
+    "description": "Login",
+    "need_account": "Need an account?",
+    "forgot_password": "Forgot Password"
+  },
+  "sign_up": {
+    "title": "Sign Up",
+    "description": "",
+    "already_have_account": "Already have an account?",
+    "create_account": "Create an account",
+    "create_new_account": "Create New Account",
+    "terms_text": "I agree to the terms of Service & Policy"
+  },
+  "auth_header": {
+    "login_title": "Login Your Account",
+    "signup_title": "Enter Details"
+  },
+  "notifications": {
+    "title": "Notifications"
+  },
+  "home": {
+    "title": "Welcome",
+    "menu": {
+      "book_service": "Book a Service",
+      "upcoming_job": "Upcoming Job",
+      "offers_promotions": "Offers & Promotions"
+    }
+  },
+
+  "pickup_junk": {
+    "title": "Would you like junk pick up\n or a delivery today?",
+    "pickup_junk_button": "Pickup Junk",
+    "delevery_today_button": "Delivery Today"
+  },
+  "location": {
+    "title": "Location",
+    "description": "Allow Customer Side to access this device’s location",
+    "options": {
+      "while_using_app": "While using the app",
+      "only_this_time": "Only this time",
+      "dont_allow": "Don’t allow"
+    }
+  },
+  "onboarding": {
+    "public_review": {
+      "header": "Review",
+      "title": "Thank you so much!",
+      "subtitle": "If you have a moment, we’d really appreciate it if you could leave a public review. It helps local businesses like us:",
+      "button_google": "Google Review",
+      "button_facebook": "Facebook Review"
+    },
+    "support_ticket": {
+      "header": "Support Ticket",
+      "title": "Support Ticket",
+      "subtitle": "Thanks for letting us know — we’re very sorry about that. Can you briefly tell us what went wrong? Someone from our team will follow up to make it right.",
+      "placeholder": "Enter text",
+      "button_submit": "Submit",
+      "alert_submitted": "Support ticket submitted!"
+    },
+    "payment_history": {
+      "title": "Payment History"
+    },
+    "welcome": {
+      "header": "Welcome!",
+      "title": "Everything You Need, Delivered\nto Your Doorstep.",
+      "feature_fast_delivery": "Fast Delivery",
+      "feature_easy_booking": "Easy Booking",
+      "button_get_started": "Get Started"
+    },
+    "last_bookings": {
+      "title": "Last Bookings"
+    },
+    "completed": {
+      "title": "Completed",
+      "pickup_label": "Pickup :",
+      "dropoff_label": "Drop-off :",
+
+      "overview_title": "Overview",
+      "service_type": "Service Type:",
+      "vehicle": "Vehicle:",
+      "price": "Price:",
+      "distance": "Distance:",
+      "job_duration": "Job Duration:",
+
+      "driver_info_title": "Driver Information",
+      "driver_name": "Name:",
+      "driver_rate": "Rate:",
+      "license_plate": "License Plate:",
+      "phone": "Phone:",
+
+      "delivery_photos_title": "Photos of Delivery",
+
+      "job_summary_title": "Job Summary",
+      "pickup_time": "Pickup Time:",
+      "dropoff_time": "Drop-off Time:",
+      "status": "Status:",
+
+      "rate_experience_button": "Rate your experience"
+    }
+  },
+  "driver": {
+    "driver_application": {
+      "title": "Driver Application",
+      "full_name": "Full Name",
+      "email": "Email",
+      "phone": "Phone Number",
+      "city": "City",
+      "vehicle_type": "Vehicle Type",
+      "truck": "Truck",
+      "trailer": "Trailer",
+      "upload_truck_photo": "Upload Photos of Truck/Trailer",
+      "upload_license": "Upload Driver's License (Photo Required)",
+      "upload_insurance": "Upload Proof of Insurance (Photo Required)",
+      "tap_upload": "Tap to choose or take a photo",
+      "pickup_radius": "Can you pickup 30 mile radius?",
+      "change": "Change"
+    },
+    "background_check": {
+      "title": "Complete a Background Check",
+      "checkr": "Checkr",
+      "description": "A link was sent to your phone via SMS. Tap the link sent by Checkr to complete your background check.",
+      "open_link": "Open Link",
+      "didnt_get_text": "Didn't get the text?",
+      "resend_link": "Resend Link",
+      "sms_title": "Checkr: Complete your background check",
+      "driver_name": "Your Name",
+      "driver_pays": "Driver pays background check"
+    },
+    "check_email": {
+      "title": "Check Email in 24 hrs",
+      "info_spam": "Please check your Spam and Promotions folder if you don’t see it.",
+      "info_search": "If you don’t see it, search \"Checkr\" in the email search bar.",
+      "info_approved": "If approved, you will have access in the app to the next step.",
+      "checking_status": "Checking approval status..."
+    },
+    "background_check_passed": {
+      "title": "Background Check Passed",
+      "subtitle": "Continue to Admin Review for final approval.",
+      "continue": "Continue",
+      "info_email": "You will receive an email and notification if you get approved or rejected.",
+      "info_next_step": "If approved, you will have access to the next step on the app."
+    },
+    "drivers_must_sign": {
+      "title": "Drivers Must Sign",
+      "subtitle": "(Click each link to sign through Document Sign)",
+      "info": "Must sign and download all or won’t let you continue.",
+      "documents": {
+        "contractor_agreement": "Independent Contractor Agreement",
+        "w9": "W-9",
+        "platform_rules": "Platform Rules",
+        "branding_rules": "Magnet & Shirt Branding Rules",
+        "dash_guide": "How to get the most out of dump dash",
+        "heavy_items": "What is Heavy Items",
+        "contract_items": "Price breakdown for truck loads",
+        "dump_sites": "Approved Dump Site Lists",
+        "tools_needed": "Tools Needed"
+      }
+    },
+    "links_watch": {
+      "title": "Links You Must Watch & Sign Up for Pay.",
+      "app_video": "7 min video on how to use the app",
+      "pay_video": "7 min video on how pay works",
+      "stripe_signup": "Stripe link to sign up"
+    },
+    "driver_settings": {
+      "title": "Driver Settings",
+      "mile_radius": "Mile Radius",
+      "steps_capable": "Steps Capable?",
+      "steps_capable_sub": "$20 per Flight",
+      "truck_size": "Mid-size or Full-size Truck",
+      "heavy_item_capable": "Heavy Item Capable?",
+      "heavy_item_sub": "$30 per Flight",
+      "continue": "Continue",
+      "options": {
+        "20 mi": "20 mi",
+        "30 mi": "30 mi",
+        "40 mi": "40 mi",
+        "Yes": "Yes",
+        "No": "No",
+        "Mid": "Mid",
+        "Full": "Full"
+      }
+    },
+    "MARKET_PLACE": {
+      "title": "Driver Market Place",
+      "info": "Jobs after 3pm may have to go to dump following day cause of dump hours",
+      "click_job": "[Click Job see Details]",
+      "address": "Address",
+      "time_frame": "Time Frame",
+      "payout_est": "Payout est",
+      "approve": "Approve",
+      "deny": "Deny",
+      "info_text": "Once approved, other drivers won’t see this job"
+    },
+    "arrival_pickup": {
+      "header": "Arrival Pickup Location",
+      "success_title": "Location Detected",
+      "success_sub": "You are at the correct pickup point.",
+      "instruction": "Please confirm your arrival before loading begins.",
+      "check_in": "Check In",
+      "info": "Checking in starts the pickup process and unlocks the photo step.",
+      "add_missing": "Add Missing Items"
+    },
+    "pickup_photo": {
+      "header": "Pickup Photos",
+      "title": "Capture Clear Photos of the Load Before it is Picked Up. These Photos Protect Both You and the Customer.",
+      "tap_photo": "Tap to choose or take a photo",
+      "change": "Change",
+      "points": [
+        "Make sure photos are clear and well-lit",
+        "Show any existing scratches, dents or damage",
+        "Do not load the item until photos are uploaded"
+      ],
+      "continue": "Continue",
+      "photo_error": "Please upload both photos"
+    },
+    "addon_needed": {
+      "header": "",
+      "question": "Add On Needed?",
+      "yes": "Yes",
+      "no": "No",
+      "points": [
+        "Refer to heavy items list",
+        "Flight of stairs?",
+        "Scattered items?",
+        "2nd load needed?"
+      ]
+    },
+    "addon_identified": {
+      "header": "Add On Identified",
+      "counters": {
+        "stairs": "Flights of Stairs",
+        "heavy": "Heavy Items",
+        "scattered": "Scattered Items"
+      },
+      "extra_items": {
+        "title": "Extra Items",
+        "points": [
+          "1/4 Load $99",
+          "1/2 Load $149",
+          "3/4 Load $199",
+          "Full Load $249"
+        ]
+      },
+      "buttons": {
+        "back": "Back",
+        "next": "Next"
+      }
+    },
+    "addon_photos": {
+      "header": "Add On Photos",
+      "title": "Take & Keep Pictures of Add Ons.",
+      "labels": {
+        "stairs": "Flights of Stairs",
+        "heavy": "Heavy Items",
+        "scattered": "Scattered Items"
+      },
+      "button": "Send for Approval",
+      "change": "Change",
+      "tap_to_choose": "Tap to choose or take a photo"
+    },
+    "addon_approved": {
+      "header": "Congratulations",
+      "title": "Approved",
+      "subtitle": "The customer approved the add-on with a\nprice of ${{amount}}. The extra charge has\nbeen added to the job.",
+      "amount": "$50.00",
+      "button": "Continue"
+    }
+  },
+  "media": {
+    "take_photo": "Take Photo",
+    "choose_gallery": "Choose from Gallery",
+    "cancel": "Cancel"
+  },
+  "profile": {
+    "title": "Profile",
+    "edit_profile": "Edit Profile",
+    "save_changes": "Save Changes",
+    "fields": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address"
+    }
+  },
+  "support": {
+    "title": "Support & Help",
+    "items": {
+      "faqs": "FAQs",
+      "liveChat": "Live Chat",
+      "callSupport": "Call Support",
+      "submitTicket": "Submit a Ticket"
+    }
+  },
+  "privacy_policy": {
+    "title": "Privacy Policy",
+    "effective_date": "Effective Date: January 1, 2026",
+    "description": "We respect your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, and safeguard your data when you use our mobile application and services.",
+    "agree": "Agree",
+    "items": {
+      "information_collect": "Information We Collect",
+      "how_use_information": "How We Use Your Information",
+      "data_sharing": "Data Sharing",
+      "data_security": "Data Security",
+      "user_rights": "User Rights"
+    }
+  },
+  "report_modal": {
+    "reason_label": "Reason",
+    "reason_placeholder": "Select reason",
+    "description_label": "Description",
+    "description_placeholder": "Describe the issue...",
+    "upload_photo": "Upload Photo",
+    "send_report": "Send Report",
+
+    "option_spam": "Spam",
+    "option_abusive": "Abusive Content",
+    "option_inappropriate": "Inappropriate",
+    "option_scam": "Scam or Fraud",
+    "option_other": "Other"
+  },
+  "settings": {
+    "title": "Settings",
+
+    "items": {
+      "edit_profile": "Edit Profile",
+      "change_password": "Change Password",
+      "notifications": "Notifications",
+      "payment_methods": "Payment Methods",
+      "support_help": "Support & Help",
+      "rate_app": "Rate Our App",
+      "terms_privacy": "Terms & Privacy",
+      "saved_addresses": "Saved Addresses"
+    },
+
+    "buttons": {
+      "logout": "Logout",
+      "delete_account": "Delete Account"
+    },
+
+    "modals": {
+      "logout_title": "Logout",
+      "logout_desc": "Are you sure you want to logout?",
+      "delete_title": "Delete Account",
+      "delete_desc": "Are you sure you want to delete your account?"
+    }
+  },
+  "no_data_msg": {
+    "no_data_found": "No Data Found",
+    "no_result_found": "No Result Found"
+  },
+
+  "form": {
+    "email": "Email",
+    "password": "Password",
+    "confirm_password": "Confirm Password",
+    "name": "Name",
+    "full_name": "Full Name",
+    "user_name": "Username",
+    "birthday": "Birthday",
+    "day": "Day",
+    "date": "Date",
+    "month": "Month",
+    "year": "Year",
+    "phone": "Phone Number"
+  },
+  "forgot_password": {
+    "title": "Forgot Password",
+    "send_code": "Send Code",
+    "reset_password": "Reset Password"
+  },
+
+  "verify_otp": {
+    "title": "Check your phone",
+    "description": "Enter 6 digit code that mentioned in the phone number",
+    "resend": "Click to resend",
+    "otp_not_received": "Haven’t got the OTP yet?",
+    "code_sent": "We sent a code a {{email}}",
+    "not_received": "Don’t receive the email?"
+  },
+
+  "reset_password": {
+    "title": "Reset Password",
+    "password_rules_title": "Password must include:",
+    "rules": {
+      "rule_1": "At least 8 characters",
+      "rule_2": "One uppercase letter",
+      "rule_3": "One lowercase letter",
+      "rule_4": "One number or special character"
+    },
+    "error_reset_token_missing": "Reset token missing"
+  },
+  "placeholder": {
+    "email": "Email",
+    "password": "Password",
+    "confirm_password": "Enter Confirm Password",
+    "name": "Name",
+    "full_name": "Full Name",
+    "user_name": "Enter Username",
+    "select_media": "Select Media...",
+    "search": "Search...",
+    "text": "Enter Text",
+    "select": "Select...",
+    "phone": "Phone Number",
+    "address_of_pickup": "Address of pickup",
+    "city": "City",
+    "zip_code": "Zip code"
+  },
+
+  "extras": {
+    "or": "Or",
+    "logout": "LOGOUT",
+    "continue_without_signup": "Click to continue without Sign Up",
+    "continue_without_login": "Click to continue without Login",
+    "back_to_login": "Back to Login",
+    "continue": "Continue",
+    "continue_as_guest": "Continue as a Guest"
+  },
+
+  "error": {
+    "login": "Login failed",
+    "signup": "Signup failed",
+    "forgot_password": "Forgot Password Failed",
+    "reset_password": "Reset Password Failed",
+    "verify_otp": "Verify OTP Failed",
+    "resend_otp": "Resend OTP Failed",
+    "logout": "Logout Failed"
+  },
+
+  "validate": {
+    "email": {
+      "required": "Email is required",
+      "invalid": "Please enter a valid email address"
+    },
+    "password": {
+      "required": "Password is required",
+      "min_length": "Password must be at least 8 characters",
+      "uppercase": "Password must contain at least one uppercase letter",
+      "lowercase": "Password must contain at least one lowercase letter",
+      "number": "Password must contain at least one number",
+      "special_char": "Password must contain at least one special character",
+      "weak": "Password is too weak"
+    },
+    "confirm_password": {
+      "required": "Confirm password is required",
+      "not_match": "Passwords do not match"
+    },
+    "name": {
+      "required": "Name is required",
+      "min_length": "Name must be at least 2 characters"
+    },
+    "username": {
+      "required": "Username is required",
+      "invalid": "Username can only contain letters, numbers, and underscores",
+      "min_length": "Username must be at least 3 characters"
+    },
+    "full_name": {
+      "required": "Full name is required"
+    },
+    "birthday": {
+      "required": "Birthday is required",
+      "invalid": "Please enter a valid date",
+      "underage": "You must be at least 18 years old",
+      "min_age": "You must be at least 13 years old"
+    },
+    "otp": {
+      "required": "OTP is required",
+      "invalid": "Invalid OTP",
+      "length": "OTP must be 4 digits"
+    },
+    "phone": {
+      "required": "Phone number is required",
+      "invalid": "Please enter a phone number"
+    },
+    "terms_text": {
+      "required": "You must agree to the terms and conditions"
+    }
+  }
+}

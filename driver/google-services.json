@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "20972862461",
+    "project_id": "dumpdash-9e62a",
+    "storage_bucket": "dumpdash-9e62a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:20972862461:android:30cdd54240f5b4009a7794",
+        "android_client_info": {
+          "package_name": "com.expoapp.dumpdash"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "20972862461-cmuiqkt95ptcjj3m9oo932p8nt62iubr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.expoapp.dumpdash",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "20972862461-odfe60pibh6lai3cupon47igkqe470nd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTiAg_73XU8Rapnds_HpYQ440yPFt0dNI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "20972862461-odfe60pibh6lai3cupon47igkqe470nd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "20972862461-096g6ochqs1mkscqs875f70rkn0rj23i.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.expoapp.dumpdash.driver"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:20972862461:android:0150f66555f8e4de9a7794",
+        "android_client_info": {
+          "package_name": "com.expoapp.dumpdash.driver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "20972862461-6lbvukh51hennj9s68hbh4toqdu6f58k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.expoapp.dumpdash.driver",
+            "certificate_hash": "00cc59ed4580c3171088ddec3997cfea141ac70d"
+          }
+        },
+        {
+          "client_id": "20972862461-odfe60pibh6lai3cupon47igkqe470nd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTiAg_73XU8Rapnds_HpYQ440yPFt0dNI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "20972862461-odfe60pibh6lai3cupon47igkqe470nd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "20972862461-096g6ochqs1mkscqs875f70rkn0rj23i.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.expoapp.dumpdash.driver"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,122 @@
+{
+  "app": {
+    "welcome": "Welcome"
+  },
+  "login": {
+    "title": "Login",
+    "description": "Login",
+    "need_account": "Need an account?",
+    "forgot_password": "Forgot Password?"
+  },
+  "sign_up": {
+    "title": "Sign Up",
+    "description": "",
+    "already_have_account": "Already have an account?",
+    "create_account": "Create an account",
+    "create_new_account": "Create New Account"
+  },
+
+  "no_data_msg": {
+    "no_data_found": "No Data Found",
+    "no_result_found": "No Result Found"
+  },
+
+  "form": {
+    "email": "Email",
+    "password": "Password",
+    "confirm_password": "Confirm Password",
+    "name": "Name",
+    "full_name": "Full Name",
+    "user_name": "Username",
+    "birthday": "Birthday",
+    "day": "Day",
+    "date": "Date",
+    "month": "Month",
+    "year": "Year",
+    "phone": "Phone Number"
+  },
+  "forgot_password": {
+    "title": "Forgot Password",
+    "send_code": "Send Code",
+    "reset_password": "Reset Password"
+  },
+
+  "verify_otp": {
+    "title": "Check your phone",
+    "description": "Enter 6 digit code that mentioned in the phone number",
+    "resend": "Resend",
+    "otp_not_received": "Haven’t got the OTP yet?"
+  },
+
+  "placeholder": {
+    "email": "Enter Email",
+    "password": "Enter Password",
+    "confirm_password": "Enter Confirm Password",
+    "name": "Enter Name",
+    "full_name": "Enter Full Name",
+    "user_name": "Enter Username",
+    "select_media": "Select Media...",
+    "search": "Search...",
+    "text": "Enter Text",
+    "select": "Select...",
+    "phone": "Enter Phone Number"
+  },
+
+  "extras": {
+    "or": "Or",
+    "logout": "LOGOUT"
+  },
+
+  "error": {
+    "login": "Login failed",
+    "signup": "Signup failed",
+    "forgot_password": "Forgot Password Failed",
+    "reset_password": "Reset Password Failed",
+    "verify_otp": "Verify OTP Failed",
+    "resend_otp": "Resend OTP Failed",
+    "logout": "Logout Failed"
+  },
+
+  "validate": {
+    "email": {
+      "required": "Email is required",
+      "invalid": "Please enter a valid email address"
+    },
+    "password": {
+      "required": "Password is required",
+      "min_length": "Password must be at least 8 characters",
+      "weak": "Password is too weak"
+    },
+    "confirm_password": {
+      "required": "Confirm password is required",
+      "not_match": "Passwords do not match"
+    },
+    "name": {
+      "required": "Name is required",
+      "min_length": "Name must be at least 2 characters"
+    },
+    "username": {
+      "required": "Username is required",
+      "invalid": "Username can only contain letters, numbers, and underscores",
+      "min_length": "Username must be at least 3 characters"
+    },
+    "full_name": {
+      "required": "Full name is required"
+    },
+    "birthday": {
+      "required": "Birthday is required",
+      "invalid": "Please enter a valid date",
+      "underage": "You must be at least 18 years old",
+      "min_age": "You must be at least 13 years old"
+    },
+    "otp": {
+      "required": "OTP is required",
+      "invalid": "Invalid OTP",
+      "length": "OTP must be 6 digits"
+    },
+    "phone": {
+      "required": "Phone number is required",
+      "invalid": "Please enter a phone number"
+    }
+  }
+}
